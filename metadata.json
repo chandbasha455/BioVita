@@ -1,0 +1,8 @@
+{
+  "name": "BioVita",
+  "description": "AI Powered Dual Biometric Emergency Patient Identification System",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
